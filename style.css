@@ -1,0 +1,277 @@
+/* ============================================== 
+   Arquivo: style.css
+   Descrição: Estilos globais e de layout para o site ODS 5 & 10.
+   ============================================== */
+
+/* Variáveis globais utilizadas em todo o site */
+:root {
+    --cor-principal: #343a40; /* Cor principal: cinza escuro */
+    --cor-secundaria: #a3172a; /* Cor secundária: vinho/roxo */
+    --cor-fundo-claro: #f8f9fa; /* Fundo claro usado em caixas */
+    --cor-texto: #343a40; /* Cor padrão dos textos */
+    --cor-branco: #ffffff; /* Branco padrão */
+    --gradiente-fundo: linear-gradient(135deg, #e0f7fa 0%, #bbdefb 100%); /* Gradiente de fundo geral */
+    --gradiente-cabecalho: linear-gradient(90deg, #ff00d4, #a31236); /* Gradiente rosa → vinho do cabeçalho */
+}
+* {
+    margin: 0; /* Remove margem padrão */
+    padding: 0; /* Remove padding padrão */
+    box-sizing: border-box; /* Inclui bordas no cálculo de largura/altura */
+}
+
+
+/* ===== Estilos gerais do body ===== */
+body {
+    font-family: 'Arial', sans-serif; /* Fonte padrão do site */
+    color: var(--cor-texto); /* Cor do texto */
+    line-height: 1.7; /* Aumenta legibilidade */
+    background: var(--gradiente-fundo); /* Fundo com gradiente suave */
+    min-height: 100vh; /* Garante altura mínima da página */
+    scroll-behavior: smooth; /* Rolagem suave */
+}
+
+/* ======================================================
+   Cabeçalho (Header) e Navegação
+   ====================================================== */
+.cabecalho {
+    background: var(--gradiente-cabecalho); /* Fundo em gradiente */
+    color: var(--cor-branco); /* Texto branco */
+    padding: 15px 5%; /* Espaçamento interno */
+    display: flex; /* Alinha conteúdo em linha */
+    justify-content: space-between; /* Espaça logo e menu */
+    align-items: center; /* Centraliza verticalmente */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra inferior */
+    position: sticky; /* Fixa no topo ao rolar */
+    top: 0; /* Fixa no topo da tela */
+    z-index: 1000; /* Mantém sobreposto a outros elementos */
+}
+
+/* Estilo da logo */
+.logo a {
+    color: var(--cor-branco); /* Texto branco */
+    text-decoration: none; /* Remove sublinhado */
+    font-size: 1.8em; /* Aumenta tamanho da logo */
+    font-weight: bold; /* Negrito */
+    letter-spacing: 1px; /* Espaçamento entre letras */
+}
+
+/* Remove os marcadores da lista do menu */
+.menu-navegacao ul {
+    list-style: none; /* Remove bolinhas */
+    display: flex; /* Mostra itens lado a lado */
+}
+
+/* Define espaço entre itens do menu */
+.menu-navegacao ul li {
+    margin-left: 30px;
+}
+
+/* Estilo dos links do menu */
+.menu-navegacao ul li a {
+    color: var(--cor-branco); /* Cor do texto */
+    text-decoration: none; /* Remove sublinhado */
+    font-size: 1.1em; /* Tamanho confortável */
+    padding: 5px 10px; /* Espaçamento interno */
+    border-radius: 5px; /* Bordas arredondadas */
+    transition: background-color 0.3s, color 0.3s; /* Animação suave */
+    font-weight: 500; /* Peso médio */
+}
+
+/* Efeito ao passar o mouse no menu */
+.menu-navegacao ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.2); /* Fundo claro transparente */
+    color: var(--cor-branco); /* Mantém cor branca */
+}
+
+/* ======================================================
+   Conteúdo Principal (Main)
+   ====================================================== */
+.container {
+    width: 90%; /* Largura responsiva */
+    max-width: 1200px; /* Máximo para telas grandes */
+    margin: 40px auto; /* Centraliza */
+    padding: 20px; /* Espaçamento interno */
+    background-color: var(--cor-branco); /* Fundo branco */
+    border-radius: 10px; /* Bordas arredondadas */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05); /* Sombra leve */
+}
+
+/* Títulos grandes das seções */
+.secao-titulo {
+    font-size: 2.5em; /* Tamanho grande */
+    color: var(--cor-principal); /* Cor escura */
+    margin-bottom: 20px; /* Espaçamento inferior */
+    border-bottom: 3px solid var(--cor-secundaria); /* Linha abaixo do título */
+    padding-bottom: 10px; /* Espaçamento interno */
+    font-weight: 700; /* Negrito forte */
+}
+
+/* Subtítulos */
+h3 {
+    font-size: 1.8em; /* Tamanho do subtítulo */
+    color: var(--cor-secundaria); /* Cor vinho */
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-weight: 600; /* Negrito médio */
+}
+
+/* ======================================================
+   Espaço para mídias (Fotos e Vídeos)
+   ====================================================== */
+.galeria-midia {
+    display: grid; /* Layout em grade */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Ajuste responsivo */
+    gap: 20px; /* Espaço entre itens */
+    margin-top: 30px; /* Espaçamento superior */
+    padding: 20px; /* Espaçamento interno */
+    background-color: var(--cor-fundo-claro); /* Fundo claro */
+    border-radius: 8px; /* Bordas arredondadas */
+}
+
+/* ======================================================
+   Rodapé (Footer)
+   ====================================================== */
+.rodape {
+    background-color: var(--cor-texto); /* Fundo escuro */
+    color: var(--cor-fundo-claro); /* Texto claro */
+    text-align: center; /* Centralizado */
+    padding: 20px 0; /* Espaçamento vertical */
+    margin-top: 50px; /* Distância do conteúdo */
+}
+
+/* ======================================================
+   Página de Contato
+   ====================================================== */
+.formulario-container {
+    max-width: 700px; /* Largura máxima */
+    margin: 40px auto; /* Centraliza */
+    padding: 30px; /* Espaçamento interno */
+    border: 1px solid #ccc; /* Borda leve */
+    border-radius: 8px; /* Bordas arredondadas */
+    background-color: var(--cor-fundo-claro); /* Fundo claro */
+}
+
+/* Labels dos inputs */
+.formulario-container label {
+    display: block; /* Quebra linha */
+    margin-bottom: 8px; /* Espaçamento inferior */
+    font-weight: bold; /* Negrito */
+    color: var(--cor-secundaria); /* Cor destaque */
+}
+
+/* Estilo dos inputs e textarea */
+.formulario-container input[type="text"],
+.formulario-container input[type="email"],
+.formulario-container textarea {
+    width: 100%; /* Ocupa toda a largura */
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc; /* Borda leve */
+    border-radius: 4px; /* Bordas arredondadas */
+    font-size: 1em; /* Tamanho padrão */
+}
+
+/* Área de texto */
+.formulario-container textarea {
+    resize: vertical; /* Permite redimensionar apenas na vertical */
+    min-height: 150px; /* Altura mínima */
+}
+
+/* Botão de envio */
+.botao-enviar {
+    background: var(--gradiente-cabecalho); /* Gradiente do cabeçalho */
+    color: var(--cor-branco); /* Texto branco */
+    border: none; /* Sem borda */
+    padding: 12px 25px; /* Espaçamento */
+    border-radius: 5px; /* Bordas arredondadas */
+    cursor: pointer; /* Ícone de clique */
+    font-size: 1.1em; /* Tamanho maior */
+    transition: opacity 0.3s; /* Efeito ao passar o mouse */
+}
+
+/* Efeito hover do botão */
+.botao-enviar:hover {
+    opacity: 0.7; /* Clareia */
+}
+
+/* ==========================
+   Estilos para vídeos e imagens
+   ========================== */
+.videoods {
+    width: 300px; /* Largura */
+    height: auto; /* Ajusta proporção */
+    padding: 40px; /* Espaçamento */
+}
+
+.videoods1 {
+    width: 500px;
+    height: 500px;
+    padding: 40px;
+}
+
+.img {
+    width: 500px;
+    height: 410px;
+    padding: 50px;
+}
+
+/* Lista personalizada */
+.lista {
+    font-size: 1.em; /* Tamanho do texto */
+    color: var(--cor-principal); /* Cor */
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-weight: 600; /* Negrito */
+    padding: 20px;
+}
+
+/* ==========================
+   Estilos da Tabela
+   ========================== */
+table {
+    font-weight: bold; /* Texto em negrito */
+    width: 100%; /* Ocupa toda a largura */
+    border-collapse: collapse; /* Remove espaços entre células */
+    margin: 20px 0; /* Espaçamento externo */
+    font-family: Arial, sans-serif; /* Fonte da tabela */
+    font-size: 16px; /* Tamanho do texto */
+}
+
+/* Células da tabela */
+table th, table td {
+    background: linear-gradient(
+        to right,
+        rgba(221, 19, 103, 0.4),  /* rosa suave */
+        rgba(229, 36, 59, 0.4)    /* vermelho suave */
+    );
+    border: 1px solid #444; /* Bordas escuras */
+    padding: 10px; /* Espaçamento interno */
+    text-align: left; /* Alinhamento do texto */
+    font-weight: bold; /* Negrito */
+}
+
+/* Estilo específico do cabeçalho da tabela */
+table th {
+    background-color: #f2f2f2; /* Cinza claro */
+    font-weight: bold;
+}
+
+/* Linhas pares da tabela */
+table tr:nth-child(even) {
+    background-color: #fafafa; /* Fundo mais claro */
+}
+
+.centralizar-imagem {
+    display: block;       /* Faz a imagem se comportar como bloco */
+    margin-left: 200px;       /* Centraliza horizontalmente */
+    max-width: 100%;      /* Evita estourar o layout */
+    height: 500px;         /* Mantém proporção */
+}
+
+.sobre {
+    margin-left: 300px;
+}
+
+.funcao {
+    margin-left: 350px;
+}

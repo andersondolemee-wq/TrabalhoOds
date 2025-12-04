@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato e Comentários</title>
+    <!-- Título exibido na aba do navegador -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Importa o arquivo de estilos da página -->
+</head>
+
+<body>
+
+    <!-- ==========================================
+         CABEÇALHO (HEADER)
+         ========================================== -->
+    <header class="cabecalho">
+
+        <div class="logo">
+            <!-- Ícones decorativos no topo -->
+            <img control src="globo.gif" width="50px" alt="">
+            <img control src="sexo.png" width="50px" alt="">
+            
+            <!-- Link que leva à página inicial -->
+            <a href="1index.html">ODS Equidade & Inclusão</a>
+        </div>
+
+        <!-- MENU DE NAVEGAÇÃO -->
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="1index.html">Início</a></li>
+                <li><a href="2ods5.html">ODS 5</a></li>
+                <li><a href="3ods10.html">ODS 10</a></li>
+                <li><a href="associacao.html">Associação</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="sobrenos.html">Sobre Nós</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ==========================================
+         CONTEÚDO PRINCIPAL
+         ========================================== -->
+    <main class="container">
+
+        <!-- Título principal da página -->
+        <h1 class="secao-titulo">✉️ Fale Conosco e Deixe Seu Comentário</h1>
+
+        <!-- FORMULÁRIO DE CONTATO -->
+        <div class="formulario-container">
+
+            <h3>Formulário de Contato</h3>
+
+            <p class="texto-artigo">
+                <!-- Orientação sobre o formulário -->
+                Use o formulário abaixo para entrar em contato ou enviar uma pergunta sobre o conteúdo.
+                
+            </p>
+
+            <!-- Formulário com campos obrigatórios -->
+          <form action="https://formspree.io/f/xeowqood" method="POST" onsubmit="enviar()" id="form-contato">
+        <div>
+            <label>Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required>
+        </div>
+
+        <div>
+            <label>E-mail:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+        </div>
+
+        <input type="submit" value="Enviar" onclick="enviar()"class="botao-enviar">
+        <script src="script.js"></script>
+</form>
+        </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         RODAPÉ DO SITE
+         ========================================== -->
+    <footer class="rodape">
+        <p>
+            &copy; 2025 ODS Equidade & Inclusão.
+            Trabalho acadêmico do Colégio Santo Inácio de Anderson Barboza, Silvio Cesar e Paulo Marcos.
+        </p>
+    </footer>
+
+    
+    
+
+</body>
+</html>
